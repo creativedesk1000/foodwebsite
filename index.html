@@ -1,0 +1,328 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>1pFoods â€” Premium Yam Flour Home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous"/>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,400;1,600&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="custom.css">
+</head>
+<body>
+  <div class="announce-bar">
+    ðŸŒ¿ Free Shipping on orders over $49.95 within the Continental U.S. â€” 100% Natural Yam Flour, no additives.
+  </div>
+  <header class="navbar" id="navbar">
+    <div class="navbar__top">
+      <a class="navbar__logo" href="/">
+        <img src="oneperson-logo.png" alt="1pFoods Logo" />
+      </a>
+      <div class="navbar__actions">
+        <div class="nav-action-item">
+          <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+          <span>Search</span>
+        </div>
+        <div class="nav-action-item">
+          <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+          <span>+1 (123) 456-7890</span>
+        </div>
+        <button class="btn-track" onclick="location.href='order-tracking.html'">Track Order</button>
+        <div class="nav-cart-btn" onclick="location.href='shop.html'">
+          <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"/></svg>
+          <span class="cart-badge">0</span>
+        </div>
+        <button class="nav-hamburger" id="hamburger" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="navbar__bottom">
+      <nav class="navbar__nav">
+        <a href="index.html" class="active">Home</a>
+        <a href="about.html">About</a>
+        <a href="shop.html">Products</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="navbar__auth">
+        <button class="btn-auth" onclick="location.href='login.html'">Login</button>
+        <button class="btn-auth btn-auth--register" onclick="location.href='register.html'">Register</button>
+      </div>
+    </div>
+  </header>
+  <div class="mobile-nav" id="mobileNav">
+    <button class="mobile-nav__close" id="navClose">âœ•</button>
+    <a href="about.html" onclick="document.getElementById('mobileNav').classList.remove('open')">About</a>
+    <a href="shop.html" onclick="document.getElementById('mobileNav').classList.remove('open')">Products</a>
+    <a href="blog.html" onclick="document.getElementById('mobileNav').classList.remove('open')">Blog</a>
+    <a href="contact.html" onclick="document.getElementById('mobileNav').classList.remove('open')">Contact</a>
+    <hr style="width: 100%; border: none; border-top: 1px solid var(--border); margin: 10px 0;">
+    <a href="login.html" onclick="document.getElementById('mobileNav').classList.remove('open')" style="font-size: 1.2rem;">Login</a>
+    <a href="register.html" onclick="document.getElementById('mobileNav').classList.remove('open')" style="font-size: 1.2rem; color: var(--primary);">Register</a>
+  </div>
+
+  <section class="page-hero">
+    <div class="hero-blob hero-blob-1"></div>
+    <div class="hero-blob hero-blob-2"></div>
+    <div class="hero-blob hero-blob-3"></div>
+    <div class="hero-grid"></div>
+    <div class="hero-leaf hero-leaf-1">ðŸŒ¿</div>
+    <div class="hero-leaf hero-leaf-2">ðŸƒ</div>
+    
+    <div class="hero-container">
+      <div class="hero-image-side">
+        <img src="west-african-yam-flour (1).png" alt="West African Yam Flour Pack" class="hero-product-img" />
+      </div>
+      <div class="page-hero__inner">
+        <div class="page-hero__eyebrow">Premium Poundo Yam Flour</div>
+        <h1 class="page-hero__title">Authentic 100% Pure Yam Flour<br><em>for Smooth, Gluten-Free Swallow.</em></h1>
+        <p class="page-hero__subtitle">Shop our premium yam flour packs made from fresh Benue yams. Fast delivery, resealable packaging, and authentic taste every time.</p>
+        <div style="display: flex; gap: 14px; flex-wrap: wrap;">
+          <a class="btn-primary-nav" href="shop.html" style="display: inline-block;">Shop Products</a>
+          <a class="btn-secondary-card" href="contact.html">Need Help?</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="trust-strip">
+    <div class="trust-item"><span>ðŸŒ¿</span> 100% Natural Ingredients</div>
+    <div class="trust-item"><span>ðŸšš</span> Free U.S. Shipping over $49.95</div>
+    <div class="trust-item"><span>â±ï¸</span> Smooth, Lump-Free Poundo Yam</div>
+    <div class="trust-item"><span>ðŸ·ï¸</span> Wholesale Discounts Available</div>
+  </div>
+
+  <section class="featured-section">
+    <div class="section-label">Featured Products</div>
+    <h2 class="section-heading">Shop the Most Popular Yam Flour Packs</h2>
+    <p class="section-copy">Same product imagery as the original home page, now presented in the elegant contact page theme. Scroll to explore 2 lb, 10 lb, and wholesale yam flour options crafted for authentic African cooking.</p>
+    <div class="feature-grid">
+      <!-- Product 1 -->
+      <article class="product-card reveal">
+        <div class="product-card__badge">HOT</div>
+        <div class="product-card__image-wrap">
+          <img src="https://1pfoods.com/images/uploaded/images/1pfoods_2lb_front_bag.jpg" alt="2Lb Bag Pure Yam Flour" />
+        </div>
+        <div class="product-card__body">
+          <div class="product-card__tag">2lb Pack</div>
+          <h3 class="product-card__title">2Lb Bag Pure Yam Flour</h3>
+          <div class="product-card__price">$9.99</div>
+          <div class="product-card__qty">
+            <button class="qty-btn minus" type="button">â€”</button>
+            <input type="text" class="qty-input" value="1" readonly>
+            <button class="qty-btn plus" type="button">+</button>
+          </div>
+          <button class="btn-card">
+            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+            Add to Cart
+          </button>
+        </div>
+      </article>
+
+      <!-- Product 2 -->
+      <article class="product-card reveal d1">
+        <div class="product-card__image-wrap">
+          <img src="https://1pfoods.com/images/uploaded/images/image6.jpg" alt="10Lb Bag Pure pounded Yam Flour" />
+        </div>
+        <div class="product-card__body">
+          <div class="product-card__tag">10lb Pack</div>
+          <h3 class="product-card__title">10Lb Bag Pure Pounded Yam Flour</h3>
+          <div class="product-card__price">$49.95</div>
+          <div class="product-card__qty">
+            <button class="qty-btn minus" type="button">â€”</button>
+            <input type="text" class="qty-input" value="1" readonly>
+            <button class="qty-btn plus" type="button">+</button>
+          </div>
+          <button class="btn-card">
+            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+            Add to Cart
+          </button>
+        </div>
+      </article>
+
+      <!-- Product 3 -->
+      <article class="product-card reveal d2">
+        <div class="product-card__badge">NEW</div>
+        <div class="product-card__image-wrap">
+          <img src="https://1pfoods.com/images/uploaded/images/pallet_of_2Lb_boxes.png" alt="Wholesale Purchase (2Lb bags)" />
+        </div>
+        <div class="product-card__body">
+          <div class="product-card__tag">Wholesale</div>
+          <h3 class="product-card__title">Wholesale Purchase (2Lb Bags)</h3>
+          <div class="product-card__price">Get Quote</div>
+          <div class="product-card__qty">
+            <button class="qty-btn minus" type="button">â€”</button>
+            <input type="text" class="qty-input" value="1" readonly>
+            <button class="qty-btn plus" type="button">+</button>
+          </div>
+          <button class="btn-card">
+            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+            Add to Cart
+          </button>
+        </div>
+      </article>
+
+      <!-- Product 4 -->
+      <article class="product-card reveal d3">
+        <div class="product-card__image-wrap">
+          <img src="https://1pfoods.com/images/uploaded/images/pallet_of_5Lb_boxes.png" alt="Wholesale Purchase (10Lb bags)" />
+        </div>
+        <div class="product-card__body">
+          <div class="product-card__tag">Wholesale</div>
+          <h3 class="product-card__title">Wholesale Purchase (10Lb Bags)</h3>
+          <div class="product-card__price">Get Quote</div>
+          <div class="product-card__qty">
+            <button class="qty-btn minus" type="button">â€”</button>
+            <input type="text" class="qty-input" value="1" readonly>
+            <button class="qty-btn plus" type="button">+</button>
+          </div>
+          <button class="btn-card">
+            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+            Add to Cart
+          </button>
+        </div>
+      </article>
+    </div>
+
+    <div class="about-grid">
+      <div class="feature-tile">
+        <div class="feature-tile__icon">ðŸ‘Œ</div>
+        <div class="feature-tile__title">Pure & Authentic</div>
+        <div class="feature-tile__text">Made from premium yams with no additives or preservatives for true African flavor.</div>
+      </div>
+      <div class="feature-tile">
+        <div class="feature-tile__icon">âš¡</div>
+        <div class="feature-tile__title">Quick Preparation</div>
+        <div class="feature-tile__text">Ready in minutes when you add hot water â€” smooth, stretchy, and lump-free.</div>
+      </div>
+      <div class="feature-tile">
+        <div class="feature-tile__icon">ðŸ“¦</div>
+        <div class="feature-tile__title">Resealable Packs</div>
+        <div class="feature-tile__text">Designed to stay fresh longer with quality packaging and easy storage.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq-section">
+    <h2 class="faq-section__heading">Frequently Asked Questions</h2>
+    <p class="faq-section__intro">Need help choosing the right yam flour? These quick answers cover shipping, product purity, wholesale orders, and what makes 1pFoods different.</p>
+    <div class="faq-grid">
+      <div class="faq-card">
+        <button class="faq-question" type="button"><span>Is 1pFoods yam flour really 100% pure?</span><strong>+</strong></button>
+        <div class="faq-answer"><p>Yes. Our yam flour is made from carefully selected yams with no additives, preservatives, or artificial fillers. That means authentic texture and clean taste every time.</p></div>
+      </div>
+      <div class="faq-card">
+        <button class="faq-question" type="button"><span>How long does the flour stay fresh?</span><strong>+</strong></button>
+        <div class="faq-answer"><p>When stored in a cool, dry place and resealed after opening, our flour stays fresh for weeks and retains its smooth, lump-free cooking performance.</p></div>
+      </div>
+      <div class="faq-card">
+        <button class="faq-question" type="button"><span>Do you offer wholesale pricing?</span><strong>+</strong></button>
+        <div class="faq-answer"><p>Yes. Wholesale options are available for restaurants, caterers, and bulk customers. Contact us through the store or email to discuss pricing and order size.</p></div>
+      </div>
+      <div class="faq-card">
+        <button class="faq-question" type="button"><span>What is the best pack for family meals?</span><strong>+</strong></button>
+        <div class="faq-answer"><p>The 10 lb pack is ideal for regular family cooking, while the 2 lb bags are great for smaller households or trial orders.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="info-strip">
+    <div class="info-tile">
+      <div class="info-tile__icon">ðŸŒ¾</div>
+      <div class="info-tile__title">Authentic Yam Flour</div>
+      <div class="info-tile__text">100% pure, naturally processed pounded yam flour with zero additives.</div>
+    </div>
+    <div class="info-tile">
+      <div class="info-tile__icon">ðŸšš</div>
+      <div class="info-tile__title">Free Delivery</div>
+      <div class="info-tile__text">Free shipping on orders over $49.95 within the Continental U.S.</div>
+    </div>
+    <div class="info-tile">
+      <div class="info-tile__icon">ðŸ“¦</div>
+      <div class="info-tile__title">Volume Discounts</div>
+      <div class="info-tile__text">Wholesale pricing available â€” more you order, more you save.</div>
+    </div>
+    <div class="info-tile">
+      <div class="info-tile__icon">ðŸ†</div>
+      <div class="info-tile__title">Best Value</div>
+      <div class="info-tile__text">Competitive pricing without compromising premium quality.</div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-brand__logo">
+          <img src="oneperson-logo.png" alt="1pFoods Logo" style="height: 40px; width: auto;" />
+        </div>
+        <p class="footer-brand__desc">We stock 100% pure natural yam flour. No chemical additives, preservatives or colour enhancers. Authentic African food staples crafted with care.</p>
+      </div>
+      <div>
+        <div class="footer-col__title">Quick Links</div>
+        <div class="footer-links">
+          <a href="about.html">About Us</a>
+          <a href="shop.html">Shop All Products</a>
+          <a href="blog.html">Blog & Recipes</a>
+          <a href="contact.html">Contact Us</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col__title">Customer Care</div>
+        <div class="footer-links">
+          <a href="order-tracking.html">Order Tracking</a>
+          <a href="shipping-returns.html">Shipping & Returns</a>
+          <a href="privacy-policy.html">Privacy Policy</a>
+          <a href="terms.html">Terms & Conditions</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col__title">Our Sites</div>
+        <div class="footer-links">
+          <a href="https://1pfoods.com/">1pFoods USA</a>
+          <a href="/ng/">1pFoods Nigeria</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copy">Â© 2025 <a href="https://1pfoods.com/">1pFoods</a>. All Rights Reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="privacy-policy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+  <script>
+    document.getElementById('hamburger').addEventListener('click', function() {
+      document.getElementById('mobileNav').classList.add('open');
+    });
+    document.getElementById('navClose').addEventListener('click', function() {
+      document.getElementById('mobileNav').classList.remove('open');
+    });
+    /* â”€â”€ Quantity Selector Logic â”€â”€ */
+    document.querySelectorAll('.product-card__qty').forEach(qty => {
+      const minus = qty.querySelector('.minus');
+      const plus = qty.querySelector('.plus');
+      const input = qty.querySelector('.qty-input');
+
+      minus.addEventListener('click', () => {
+        let val = parseInt(input.value);
+        if(val > 1) input.value = val - 1;
+      });
+
+      plus.addEventListener('click', () => {
+        let val = parseInt(input.value);
+        input.value = val + 1;
+      });
+    });
+
+    /* â”€â”€ IntersectionObserver reveal â”€â”€ */
+    const io = new IntersectionObserver(entries => {
+      entries.forEach(e => { if(e.isIntersecting){ e.target.classList.add('visible'); io.unobserve(e.target); } });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.reveal, .reveal-left, .reveal-right').forEach(el => io.observe(el));
+  </script>
+</body>
+</html>
+
